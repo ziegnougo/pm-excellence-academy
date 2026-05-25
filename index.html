@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Formation executive en gestion de projet — outils pratiques et préparation aux certifications internationales." />
+  <title>PM Excellence — Formation Executive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="logo" aria-label="Accueil PM Excellence">
+        <span class="logo-mark">PM</span>
+        <span class="logo-text">Excellence</span>
+      </a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="#programme">Programme</a>
+        <a href="#outils">Outils</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#plateforme">Ma formation</a>
+      </nav>
+      <button type="button" class="btn btn-primary btn-sm" data-action="start-training">Commencer</button>
+      <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Formation executive · Rythme personnalisé</p>
+          <h1>Maîtrisez la gestion de projet <em>par la pratique</em></h1>
+          <p class="lead">
+            Un parcours structuré d'environ <strong>90 séances</strong>, à raison d'une par jour,
+            combinant méthodologies reconnues, maîtrise des outils du marché et préparation
+            aux certifications internationales.
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary btn-lg" data-action="start-training">Démarrer la séance du jour</button>
+            <a href="#programme" class="btn btn-outline btn-lg">Voir le programme</a>
+          </div>
+          <dl class="hero-stats">
+            <div><dt>90</dt><dd>séances guidées</dd></div>
+            <div><dt>6</dt><dd>outils maîtrisés</dd></div>
+            <div><dt>4</dt><dd>parcours certification</dd></div>
+          </dl>
+        </div>
+        <aside class="instructor-card" aria-labelledby="instructor-title">
+          <div class="instructor-badge">Votre enseignant</div>
+          <h2 id="instructor-title">Prof. Alexandre Mercer</h2>
+          <p class="instructor-title">Gestion de projet · Harvard Business School</p>
+          <blockquote>
+            « En gestion de projet, la théorie ne vaut que ce que la pratique en fait.
+            Chaque séance vous confronte à un cas réel et à un livrable concret. »
+          </blockquote>
+          <ul class="instructor-credentials">
+            <li>MBA, Harvard Business School</li>
+            <li>20+ ans en conseil et delivery (Fortune 500)</li>
+            <li>PRINCE2 Practitioner · PSM I · CSM</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="programme">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">Curriculum</p>
+          <h2>Un parcours en quatre phases</h2>
+          <p>Progression quotidienne à votre rythme. Chaque séance dure 45 à 60 minutes et se termine par un exercice pratique validé.</p>
+        </header>
+        <div class="phases-grid" id="phases-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="outils">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">Outils professionnels</p>
+          <h2>Maîtrise pratique des outils leaders</h2>
+          <p>Pas de démonstration passive : vous configurez, planifiez et pilotez un projet fil rouge sur chaque plateforme.</p>
+        </header>
+        <div class="tools-grid" id="tools-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="certifications">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">Certifications internationales</p>
+          <h2>Préparation ciblée aux examens</h2>
+          <p>Quiz format examen, fiches de révision et simulations chronométrées intégrées au parcours.</p>
+        </header>
+        <div class="certs-grid" id="certs-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-platform" id="plateforme">
+      <div class="container platform-layout">
+        <div class="platform-sidebar">
+          <header class="platform-header">
+            <p class="eyebrow">Espace apprenant</p>
+            <h2>Ma formation</h2>
+            <div class="progress-card">
+              <div class="progress-meta">
+                <span>Progression globale</span>
+                <strong id="progress-percent">0%</strong>
+              </div>
+              <div class="progress-bar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" id="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+              </div>
+              <p class="progress-detail" id="progress-detail">Séance 0 sur 90 · Commencez aujourd'hui</p>
+            </div>
+            <button type="button" class="btn btn-primary btn-block" data-action="open-today">Séance du jour</button>
+          </header>
+          <nav class="session-filters" aria-label="Filtrer les séances">
+            <button type="button" class="filter active" data-filter="all">Toutes</button>
+            <button type="button" class="filter" data-filter="fundamentals">Fondamentaux</button>
+            <button type="button" class="filter" data-filter="tools">Outils</button>
+            <button type="button" class="filter" data-filter="agile">Agile & Scrum</button>
+            <button type="button" class="filter" data-filter="cert">Certification</button>
+          </nav>
+        </div>
+        <div class="platform-main">
+          <div class="session-list" id="session-list" role="list"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section session-modal-host" id="session-modal" hidden>
+      <div class="modal-backdrop" data-action="close-modal"></div>
+      <article class="modal" role="dialog" aria-labelledby="modal-title" aria-modal="true">
+        <header class="modal-header">
+          <div>
+            <p class="modal-day" id="modal-day"></p>
+            <h3 id="modal-title"></h3>
+          </div>
+          <button type="button" class="modal-close" data-action="close-modal" aria-label="Fermer">&times;</button>
+        </header>
+        <div class="modal-body" id="modal-body"></div>
+        <footer class="modal-footer">
+          <button type="button" class="btn btn-outline" data-action="close-modal">Fermer</button>
+          <button type="button" class="btn btn-primary" id="modal-complete-btn" data-action="complete-session">Marquer comme terminée</button>
+        </footer>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>PM Excellence</strong> — Programme de formation en gestion de projet.</p>
+      <p class="disclaimer">Ce programme est un cadre pédagogique indépendant. Les certifications (PRINCE2, Scrum.org, Scrum Alliance, etc.) sont délivrées par leurs organismes respectifs.</p>
+      <p class="copyright">&copy; 2026 PM Excellence Academy</p>
+    </div>
+  </footer>
+
+  <script src="js/curriculum.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
